@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+/* 
+@theme{
+    --color-lightblue : #2ea5b8;}
+
+@layer base{
+    /* h1{
+        color : white;
+        font-size : 40px;
+        padding: 0 20px;
+        margin: 12px;
+        font-size : 24px;
+        text-align: center;
+        background-color: rgb(31, 180, 180);
+        width: 250px;
+        height: 50px;
+        border-radius: 10px; 
+
+    } */
+
+
+    /* h1 {
+        @apply text-2xl text-white bg-lightblue rounded-2xl p-3 m-3 w-80 text-center;
+    }
+}  */
+
+/* @layer components{
+    .parent {
+       @apply grid gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6;
+    }
+
+    .child {
+       @apply  max-w-sm border-2 p-2 border-slate-300 rounded-md shadow-lg;
+        }
+    .image {
+        @apply w-full rounded
+    }
+    .para {
+    @apply p-4 text-justify
+
+    }
+} */
+
+@layer components {
+    .parent{
+            @apply h-[500px] w-[400px] bg-slate-300 p-5 m-auto mt-10 rounded-lg hover:scale-105 hover:text-white hover:bg-slate-900 transition duration-300;
+
+    }
+
+    .image{
+        @apply hover:rounded-lg hover:border-red-950 border-4;
+    }
+    .child1 {
+        @apply text-center tracking-widest font-bold font-serif p-4 hover:underline hover:scale-105 transition duration-75 transform hover:translate-x-2;
+    }
+
+    .child2 {
+        @apply font-serif transition hover:skew-x-3;
+
+    }
+
+}
